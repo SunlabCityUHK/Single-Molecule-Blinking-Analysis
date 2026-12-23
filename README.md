@@ -1,4 +1,4 @@
-# Single-Molecule Dye Analysis
+# Single-Molecule-Blinking-Analysis
 
 MATLAB code for single-molecule fluorescence movies: spot detection, 2D Gaussian localization, intensity-to-photon conversion, threshold-based ON/OFF segmentation, blinking counts, ON/OFF durations, photon statistics, and duty cycles. HMM and kinetic model fitting are not included.
 
