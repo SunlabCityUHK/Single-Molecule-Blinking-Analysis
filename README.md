@@ -46,3 +46,10 @@ bfmatlab/                   Third-party Bio-Formats reader
 useless/                    Unused tools and older scripts (off the runtime path)
 Presentations/              Existing comparison slides and images (excluded from Git)
 ```
+
+
+## Author contributions
+
+Xiaoming Zhu and Bing Fu developed the MATLAB scripts for 
+single-molecule localization and blinking analysis.
+City University of Hong Kong, Hong Kong SAR, China
