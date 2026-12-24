@@ -8,7 +8,14 @@ MATLAB code for single-molecule fluorescence movies: spot detection, 2D Gaussian
 - **Bleach Curve Analysis Only** requires existing `localization_results*.mat` files from a previous run. Choose **Full analysis** to start with raw images.
 - Optional: a bright-field image for drawing regions of interest.
 
-Use MATLAB with Image Processing Toolbox, Optimization Toolbox, and Statistics and Machine Learning Toolbox. Parallel processing requires Parallel Computing Toolbox. Keep the bundled `bfmatlab/` reader and its Java package for ND2 input.
+## System requirements
+
+The scripts were tested using MATLAB R2024a on Windows 11 (64-bit).
+Image Processing Toolbox, Optimization Toolbox and Statistics and
+Machine Learning Toolbox are required. Parallel Computing Toolbox
+is optional for parallel processing. Bio-Formats 8.1.1 is included
+for reading Nikon ND2 files.Keep the bundled `bfmatlab/` reader and 
+its Java package for ND2 input.
 
 ## Run and parameters
 
